@@ -48,7 +48,7 @@
 **📁 Projects**
 
 * [4mula](https://github.com/seogideogi/4mula) - GAT & CatBoost 모델 활용 금융사기 데이터 분석 및 비교
-* (포트폴리오 저장소 추가 예정)
+* [da-with-claude-code](https://github.com/seogideogi/da-with-claude-code) - 데이터 아키텍트 업무를 Claude Code 멀티 에이전트로 나눠 하는 작업 방식과 표준 점검 예시 스킬
 
 **🔗 Links**
 
