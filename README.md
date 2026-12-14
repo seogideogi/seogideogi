@@ -1,61 +1,55 @@
-# 📊 Wisdom in Data, Joy in Insights | Data Scientist & Data Architect
+# 📊 Wisdom in Data, Joy in Insights | Data Architect × AI
 
-**안녕하세요! 15년 이상의 데이터 경험**을 바탕으로 데이터 혁신을 현실로 만들어내는 데이터 전문가입니다. 🚀
+**안녕하세요! 17년 이상의 데이터 경험**을 바탕으로, AI가 읽고 쓸 수 있는 데이터를 설계하고 AI와 함께 일하는 방식을 만드는 데이터 아키텍트입니다. 🚀
 
 **주요 강점:**
 
-* **데이터 과학 & 머신러닝:**  GNN (Graph Neural Network), CatBoost 모델 전문가. 특히 **금융 사기 탐지 프로젝트** 경험을 통해 복잡한 데이터 문제 해결 능력을 입증했습니다. Python, PyTorch, PyG 등을 활용한 딥러닝 모델 개발 및 성능 분석에 능숙합니다.
-* **데이터 아키텍처 & 데이터베이스:**  Oracle DB, SQL 전문가. 데이터 모델링, 표준화, SQL 튜닝, 데이터 아키텍처 설계 및 최적화 경험이 풍부합니다. 대규모 시스템 구축 및 운영 경험을 바탕으로 데이터 기반 혁신을 주도합니다.
-* **다양한 경험:** 데이터 과학, 데이터 엔지니어링, IT 운영 등 다양한 역할 수행 경험을 통해 폭넓은 시각과 문제 해결 능력을 갖추었습니다. e-커머스, 금융, 공공기관 등 다양한 산업 분야에서 데이터 기반 비즈니스 성장을 이끈 경험이 있습니다.
-* **지속적인 학습:** 아이펠 (AIFFEL) 데이터 사이언티스트 과정 3기 부트캠프 참여를 통해 최신 데이터 과학 기술을 꾸준히 학습하고 있습니다.
+* **데이터 아키텍처 & 표준화:** 데이터 모델링, 데이터 표준화(단어·도메인·용어), 메타데이터 관리, ETL 매핑 설계. 메달리온 아키텍처(Bronze·Silver·Gold) 기반 DW 설계 경험.
+* **AI와 함께 일하기:** Claude Code 멀티 에이전트(PMO·DA·DE·DEV 역할 분담) 협업 체계를 설계·운영하고, 표준 점검·결정 전파·산출물 검증을 자동화했습니다. 이 방식을 다음 프로젝트에서 바로 쓰는 착수 키트(스킬 + 가이드)로 묶었습니다.
+* **데이터 플랫폼:** Snowflake, Databricks, PostgreSQL, Oracle Exadata, MySQL, AWS.
+* **성능 & 운영:** SQL 튜닝, DB 진단, DBA. 대규모 e-커머스(11번가) 광고 시스템 DB 설계·튜닝.
+* **데이터 과학:** GNN(GAT)·CatBoost 기반 금융사기 탐지 모델 개발 (아이펠 데이터 사이언티스트 3기).
 
 **🛠️ Skills**
 
-**Data Science & Machine Learning:**
-* **Deep Learning:** GNN (Graph Neural Network), CatBoost, PyTorch, TorchVision, TorchAudio, Torch-geometric, scatter, sparse
-* **Machine Learning:** scikit-learn, imbalanced-learn, lightgbm, xgboost, catboost, GAT, PC-GNN
-* **Data Analysis & Visualization:** pandas, numpy, matplotlib, seaborn, scipy, Faker, SVD, Streamlit
-* **Languages:** Python (90%)
+**Data Architecture & Platform:**
+* **Data Architecture:** Data Modeling, Data Standardization, Metadata Management, Medallion Architecture, ETL Mapping, Data Migration Planning
+* **Data Platform / Database:** Snowflake, Databricks, PostgreSQL, Oracle DB, Oracle Exadata, MySQL, MS-SQL, BigQuery
+* **SQL:** SQL, SQL Tuning, PL/SQL ([튜닝 포트폴리오](https://velog.io/@rhodalee/PortfolioofExperienceinOracleSQLTuningandPerformanceMonitoring))
+* **Cloud:** AWS, Naver Cloud
 
-**Data Architecture & Database:**
-* **Database:** Oracle DB, Oracle Exadata, MySQL, MS-SQL, SYBASE, ALTIBASE
-* **Data Architecture:** Data Modeling, Data Standardization, Metadata Management, Data Migration Planning / DB Design & Consulting / Graph Database
-* **SQL:** SQL, SQL Tuning, PL/SQL (80%)] (https://velog.io/@rhodalee/PortfolioofExperienceinOracleSQLTuningandPerformanceMonitoring)
+**AI & Data Science:**
+* **AI 협업:** Claude Code (멀티 에이전트, 스킬 제작)
+* **Machine Learning / Deep Learning:** PyTorch, Torch-geometric, GNN(GAT), CatBoost, scikit-learn, lightgbm, xgboost
+* **Data Analysis:** Python, pandas, numpy, matplotlib, seaborn, Streamlit, NetworkX
 
-**Programming Languages & Tools:**
-* **Languages:** Java, JSP, XML, Ajax, Lafj (70%)
-* **Tool:** DA#, ER-WIN, Orange, TOAD, SQL Developer, Eclipse, Git, SVN, CVS, Resin, Tomcat, Weblogic, JEUS, STRUTS, Conda, Conda-pack, CUDA Toolkit
-* **Cloud:** AWS
-* **Network Analysis:** NetworkX
-* **Project Management & Collaboration:** Notion, Jira
+**Tools:**
+* DA#, 데이터웨어, ER-WIN, Orange, TOAD, Git, GitLab, Jira, Confluence, Notion
 
 **📊 Experiences (Summary)**
 
-* **아이펠 (AIFFEL) - 데이터 사이언티스트 3기** (2024.10 - 현재):  최신 데이터 과학 기술 학습 및 프로젝트 진행 중 (부트캠프)
-* **금융결제원 - 금융사기 탐지 프로젝트** (2024.10 - 2025.04): 데이터사이언티스트, GNN 및 CatBoost 모델 활용 금융 사기 탐지 모델 개발 및 성능 분석
-* **위즈베이스 - DB 컨설팅 책임연구원** (2015.08 - 2018.02): DA, SQL Tuning, DBA, 다양한 기업 DB 컨설팅 및 성능 최적화
-* **11번가 - IT 본부 운영그룹 매니저** (2010.6  - 2015.6 ): DA, Exadata, SQL Tuning, 프로젝트 매니징, DBA, 광고 시스템 DB 아키텍처 설계 및 튜닝
-* ... (더 많은 경력은 링크드인/커리어리 참조)
+* **베스핀글로벌 - 데이터 아키텍트(DA)** (2025.06 - 현재)
+  * 국내 화장품 대기업 마케팅 AI 플랫폼 데이터 구축 (2026.11 - 2026.12): 메달리온 아키텍처 기반 DW 설계, 데이터 표준화, ETL 매핑, Claude Code 멀티 에이전트 협업 운영
+  * 대형 생명보험사 영업지원 시스템 고도화 (2026.04 - 2026.08): DBA, MySQL (On-premises / Naver Cloud)
+  * 전자소재 제조 대기업 AI 과제 데이터 플랫폼 구축 (2025.09 - 2026.03): DW 데이터 아키텍처 설계, 요구사항 정의, ETL 매핑 (Databricks, PostgreSQL)
+* **아이펠 (모두의연구소) - 데이터 사이언티스트 3기** (2024.10 - 2025.04): 금융 공공기관 데이터 기반 금융사기 탐지 프로젝트 팀장, GNN·CatBoost 모델 개발 및 성능 분석
+* **위즈베이스 - DB 컨설팅 책임연구원** (2015.08 - 2018.02): 대형 인터넷면세점 차세대 DA·표준화, 반도체·식품·홈쇼핑 기업 SQL 튜닝
+* **11번가 - IT 본부 운영그룹 매니저** (2010.06 - 2015.07): 광고 시스템 DB 아키텍처 설계 및 튜닝, Exadata, Oracle 10g→11g 업그레이드
+* **굿어스 · 개발(Java) 경력** (2002 - 2009): Oracle DBA·기술지원, Java 웹 개발
 
 **🏆 Certifications**
 
+* Databricks Certified Data Engineer Professional | 2025.08 | Databricks
+* Databricks Certified Data Engineer Associate | 2025.07 | Databricks
 * OCP (Oracle Certified Professional) | 2005.10 | Oracle
 * SCJP (Sun Certified Java Programmer) | 2001.12 | Sun Microsystems (현 Oracle)
-* 나무의사 1차 합격 | 2023.07 | 한국임업진흥원
 * 식물보호산업기사 | 2022.06 | 한국산업인력공단
 
-**🔗 Social Media**
+**📁 Projects**
 
-* **LinkedIn:** [링크드인 프로필 URL]
-* **Careerly:** [커리어리 프로필 URL]
-* **Blog:** [블로그 URL] (https://velog.io/@rhodalee/posts)
+* [4mula](https://github.com/seogideogi/4mula) - GAT & CatBoost 모델 활용 금융사기 데이터 분석 및 비교
+* (포트폴리오 저장소 추가 예정)
 
-**📫 Let's Connect!**
+**🔗 Links**
 
-데이터 과학, 데이터 엔지니어링, 데이터 기반 혁신에 대한 논의를 환영합니다. 언제든지 편하게 연락 주세요!
-
----
-**📊 프로젝트 (Project)**
-------
-![프로젝트_썸네일_포뮬라](https://github.com/seogideogi/4mula)
-- GAT & CATBoost 모델 활용. 금융사기 데이터 분석 및 비교
+* **Blog:** https://velog.io/@rhodalee/posts
